@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "abc123",
+    "title": "Cannot save a new car",
+    "description": "problem when clicking Save",
+    "severity": 3,
+    "createdAt": 1542107359454,
+     "labels": ["critical", "need-CR", "dev-branch"]
+  },
+  {
+    "_id": "abc1234",
+    "title": "Cannot read a new car",
+    "description": "problem when clicking Read",
+    "severity": 2,
+    "createdAt": 1542107359454,
+     "labels": ["critical", "need-CR", "dev-branch"]
+  },
+  {
+    "_id": "th4zw300x4f",
+    "title": "New111 Bug",
+    "description": "something",
+    "severity": 4,
+    "createdAt": 1776321454360,
+     "labels": ["critical", "need-CR", "dev-branch"]
+  },
+  {
+    "_id": "4k3xqi8a2de",
+    "title": "N11 Bug",
+    "description": "something",
+    "severity": 3,
+    "createdAt": 1776321495640,
+     "labels": ["critical", "need-CR", "dev-branch"]
+  }
+]
